@@ -10,7 +10,6 @@ Versión probada: **3.41.1**
 
 | ETAPA | ANÁLISIS DE RESUTADO |
 |--------|----------------------|
-| Ejecución de Pruebas | Se realizaron diferentes ejecuciones de esta prueba con el fin de verificar su aleatoriedad. El tiempo promedio, se encontraba en 
-30 segundos hasta 1 minuto aproximadamente. |
+| Ejecución de Pruebas | Se realizaron diferentes ejecuciones de esta prueba con el fin de verificar su aleatoriedad. El tiempo promedio, se encontraba en 30 segundos hasta 1 minuto aproximadamente. |
 | Resultados de las pruebas | Después de probar diferentes semillas, los resultados no arrojaban errores en la interfaz.|
 |Conclusión| Para obtener buenos resultados de monkey testing, hay que disponer de largos tiempos de ejecución con el objetivo de encontrar errores.|
