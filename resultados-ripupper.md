@@ -4,6 +4,7 @@ El aplicativo GHOST se ejecutó localmente, la URL http://localhost:2368.
 
 Versión probada: **3.41.1**
 
+![image](https://user-images.githubusercontent.com/123520441/235311902-b1d14bd9-4ecd-47f7-8977-9970358f194a.png)
 
 
 
