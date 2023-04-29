@@ -1,6 +1,6 @@
 # Resultados ejecución herramienta Monkey Cyppress en la aplicación GHOST.
 
-El aplicativo GHOST se ejecutó localmente, la Url http://localhost:8080.
+El aplicativo GHOST se ejecutó localmente, la Url http://localhost:2368.
 
 Versión probada: **3.41.1**
 
