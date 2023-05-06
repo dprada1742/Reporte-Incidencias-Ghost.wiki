@@ -8,3 +8,6 @@
 * [Resultados RIPupper en Ghost](resultados-ripupper)
 * [Pros/Contras RIPupper](análisis-ripupper)
 ***
+### Semana 05
+* [Pros/Contras Cypress](análisis-cypress)
+* [Pros/Contras Kraken](análisis-kraken)
