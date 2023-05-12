@@ -9,6 +9,4 @@
 | CONS| CONS|
 |----|--------|
 |  Encontramos que resemble se centra principalmente en la comparación de imágenes y no ofrece informes de pruebas detallados, ni otras funciones de pruebas avanzadas para implementar.  |  Encontramos que esta herramienta necesita configurar el entorno de prueba y la lógica de comparación. Requiere codificación y configuración adicionales para capturar un flujo de capturas completo. |
-| Requiere que algunas etapas tengan intervención de un humano para definir si los hallazgos de estas pruebas
-corresponden a problemas de interfaz. |  Los resultados de la prueba deben ser interpretados, ya que establecer criterios de aceptación de forma
-automática no asegura que sean adecuadamente catalogadas como correctas o incorrectas.   |
+| Requiere que algunas etapas tengan intervención de un humano para definir si los hallazgos de estas pruebas corresponden a problemas de interfaz. |  Los resultados de la prueba deben ser interpretados, ya que establecer criterios de aceptación de forma automática no asegura que sean adecuadamente catalogadas como correctas o incorrectas. |
