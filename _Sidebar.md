@@ -11,3 +11,7 @@
 ### Semana 05
 * [Pros/Contras Cypress](análisis-cypress)
 * [Pros/Contras Kraken](análisis-kraken)
+
+### Semana 06
+* [Pros/Contras Resemble.js](análisis-resemble)
+* [Pros/Contras Backstop.js](análisis-backstop)
