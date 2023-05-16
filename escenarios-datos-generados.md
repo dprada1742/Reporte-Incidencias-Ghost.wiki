@@ -16,8 +16,8 @@ A continuación, se presentan 60 escenarios sobre la aplicación Ghost. Están i
 |Crear y editar la URL de un post con una URL de 256 caracteres|Pseudo aleatorio|
 |Crear y editar el título de meta datos con 300 caracteres|Pseudo aleatorio|
 |Crear y editar el título de meta datos con 301 caracteres|Pseudo aleatorio|
-|Crear y editar la descripción de meta datos con 500 caracteres|Pseudo aleatorio|
-|Crear y editar la descripción de meta datos con 501 caracteres|Pseudo aleatorio|
+|Crear y editar la descripción de meta datos con 500 caracteres|Apriori|
+|Crear y editar la descripción de meta datos con 501 caracteres|Apriori|
 
 ## Funcionalidad: Editar Tag
 4 Escenarios
