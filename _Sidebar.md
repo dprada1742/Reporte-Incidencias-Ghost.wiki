@@ -15,3 +15,6 @@
 ### Semana 06
 * [Pros/Contras Resemble.js](análisis-resemble)
 * [Pros/Contras Backstop.js](análisis-backstop)
+
+### Semana 07
+* [Distribución escenarios y generación de datos](escenarios-datos-generados)
