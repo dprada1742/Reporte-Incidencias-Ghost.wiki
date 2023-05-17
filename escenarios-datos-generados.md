@@ -25,13 +25,13 @@ A continuación, se presentan 60 escenarios sobre la aplicación Ghost. Están i
 |14. Editar autor inexistente|Datos aleatorios|
 
 ## Funcionalidad: Editar Tag
-### 4 Escenarios
+### 7 Escenarios
 |Escenario|Generación datos|
-|:----|:----|
-|1. Editar tag datos validos|Datos aleatorios|
-|2. Editar tag nombre repetido|Datos aleatorios|
-|3. Editar un nuevo tag con una descripcion con tamaño mayor a 500|Datos aleatorios|
-|4. Crea un nuevo tag y lo edita con slug vacio|Datos aleatorios|
+|:--------------|:----|
+|**Editar un nuevo tag con tamaños de campos inválidos** <br> 1. Editar nombre con 192 caracteres o mas (frontera +1 o mas) <br> 2. Editar Slug con 192 carateres o mas (frontera +1 o mas) <br> 3. Editar Descripcion con 501 carateres o mas (frontera +1 o mas)<br>  4. Editar Nombre vacio|Pool de datos a priori. Disponibles en el archivo **Tag Tamaños Invalidos.json**.<br> La generacion de los datos se realizó con la ayuda de Mockaroo|
+|5. Editar tag datos validos|Datos aleatorios|
+|6. Editar tag nombre repetido|Datos aleatorios|
+|7. Crea un nuevo tag y lo edita con slug vacio|Datos aleatorios|
 
 
 
