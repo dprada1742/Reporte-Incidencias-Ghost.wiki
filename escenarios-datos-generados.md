@@ -20,8 +20,8 @@ A continuación, se presentan 60 escenarios sobre la aplicación Ghost. Están i
 |10. Campo Excerpt con caracteres especiales||
 |11. Campo Tag con caracteres especiales||
 |||
-|12. Crear y editar la URL de un post con una URL de 255 caracteres|Pseudo aleatorio|
-|13. Crear y editar la URL de un post con una URL de 256 caracteres|Pseudo aleatorio|
+|12. Crear y editar la URL de un post con una URL de 255 caracteres|Datos aleatorios|
+|13. Crear y editar la URL de un post con una URL de 256 caracteres|Datos aleatorios|
 |14. Editar autor inexistente|Datos aleatorios|
 
 ## Funcionalidad: Editar Tag
