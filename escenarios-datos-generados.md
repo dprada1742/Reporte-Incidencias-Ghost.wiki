@@ -9,7 +9,7 @@ A continuación, se presentan 60 escenarios sobre la aplicación Ghost. Están i
 |3. Crear y editar el tag de un post|Datos aleatorios|
 |4. Crear y editar la URL de un post|Datos aleatorios|
 |||
-|Crear y editar el post superando longitudes máximas. 4 Escenarios: |Apriori [Generación de datos](https://my.api.mockaroo.com/post_length.json?key=8daae1b0)|
+|Crear y editar el post superando longitudes máximas. 4 Escenarios: |Apriori [Generación de datos](https://api.mockaroo.com/api/71fd9690?count=50&key=8daae1b0)|
 |5. Nombre del post, más de 255 caracteres||
 |6. Meta título, más de 300 caracteres||
 |7. Meta descripción, más de 500 caracteres||
