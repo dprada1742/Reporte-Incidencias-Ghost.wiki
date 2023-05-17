@@ -4,18 +4,22 @@ A continuación, se presentan 60 escenarios sobre la aplicación Ghost. Están i
 14 Escenarios
 |Escenario|Generación datos|
 |:----|:----|
-|Crear y editar el nombre de un post|Datos aleatorios|
-|Crear dos posts con nombre diferente y editarlos para que queden con el mismo nombre|Datos aleatorios|
-|Crear y editar el tag de un post|Datos aleatorios|
-|Crear y editar la URL de un post|Datos aleatorios|
+|1. Crear y editar el nombre de un post|Datos aleatorios|
+|2. Crear dos posts con nombre diferente y editarlos para que queden con el mismo nombre|Datos aleatorios|
+|3. Crear y editar el tag de un post|Datos aleatorios|
+|4. Crear y editar la URL de un post|Datos aleatorios|
 |Crear y editar el post superando longitudes máximas. 4 Escenarios: |Apriori|
-|* Nombre del post, más de 255 caracteres||
-|* Meta título, más de 300 caracteres||
-|* Meta descripción, más de 500 caracteres||
-|* Twitter título, más de 300 caracteres|||Crear y editar el nombre de un post con un título con caracteres especiales|Apriori|
-|Crear y editar el tag de un post con un nombre con caracteres especiales|Apriori|
-|Crear y editar la URL de un post con una URL de 255 caracteres|Pseudo aleatorio|
-|Crear y editar la URL de un post con una URL de 256 caracteres|Pseudo aleatorio|
+|5. Nombre del post, más de 255 caracteres||
+|6. Meta título, más de 300 caracteres||
+|7. Meta descripción, más de 500 caracteres||
+|8. Twitter título, más de 300 caracteres|||Crear y editar el nombre de un post con un título con caracteres especiales|Apriori|
+|Crear y editar un post con un nombre con caracteres especiales|Pseudo aleatorio|
+|9. Nombre del post con caracteres especiales||
+|10. Campo Excerpt con caracteres especiales||
+|11. Campo Tag con caracteres especiales||
+|12. Crear y editar la URL de un post con una URL de 255 caracteres|Pseudo aleatorio|
+|13. Crear y editar la URL de un post con una URL de 256 caracteres|Pseudo aleatorio|
+|14. Editar autor inexistente|Aleatorio|
 
 ## Funcionalidad: Editar Tag
 4 Escenarios
