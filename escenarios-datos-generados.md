@@ -3,7 +3,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |Escenario|Herramienta|Total|
 |:----|:----|:----|
 |Editar Post|Cypress|14|
-|Editar Tag|Cypess|7|
+|Editar Tag|Cypess|10|
 |Create Tag|Cypress|13|
 |||
 ||Total|120|
@@ -24,13 +24,16 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 
 ## Funcionalidad: Editar Tag
-### 7 Escenarios Cypress
+### 10 Escenarios Cypress
 |Escenario|Generación datos|
 |:--------------|:----|
 |**Editar un nuevo tag con tamaños de campos inválidos** <br> **1.** Editar nombre con 192 caracteres o mas (frontera +1 o mas) <br> **2.** Editar Slug con 192 carateres o mas (frontera +1 o mas) <br> **3.** Editar Descripcion con 501 carateres o mas (frontera +1 o mas)<br>  **4.** Editar Nombre vacio|Pool de datos a priori. Disponibles en el archivo **Tag Tamaños Invalidos.json**.<br> La generacion de los datos se realizó con la ayuda de Mockaroo|
-|**5.** Editar tag datos validos|Datos aleatorios|
-|**6.** Editar tag nombre repetido|Datos aleatorios|
-|**7.** Crea un nuevo tag y lo edita con slug vacio|Datos aleatorios|
+|**5.** Editar tag con nombre de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_name_chars.json?key=b779c690)|
+|**6.** Editar tag con slug de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_slug_chars.json?key=b779c690)|
+|**7.** Editar tag con descripción de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_description_tags.json?key=b779c690)|
+|**8.** Editar tag datos validos|Datos aleatorios|
+|**9.** Editar tag nombre repetido|Datos aleatorios|
+|**10.** Crea un nuevo tag y lo edita con slug vacio|Datos aleatorios|
 
 ## Funcionalidad: CrearTag
 ### 13 Escenarios Cypress 
