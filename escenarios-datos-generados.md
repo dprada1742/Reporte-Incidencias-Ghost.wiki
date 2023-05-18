@@ -1,4 +1,4 @@
-A continuación, se presentan 60 escenarios sobre la aplicación Ghost. Están implementadas en este repositorio en Cypress y en Kraken, para un total de 120 escenarios
+A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están implementadas en este repositorio en Cypress y en Kraken.
 
 ## Funcionalidad: Editar Post
 ### 14 Escenarios Cypress
