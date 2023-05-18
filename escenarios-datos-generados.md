@@ -51,9 +51,9 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 |Escenario|Generación datos|
 |:--------------|:----|
-|**1.** Crea dos tag con el mismo nombre|Datos aleatorios- Faker|
-|**2.** Crear un tag con slug vacio|Datos aleatorios- Faker|
-|**3.** Crear un tag y valido|Datos aleatorios- Faker|
+|**1.** Crea dos tag con el mismo nombre|Datos aleatorios- Variables Kraken|
+|**2.** Crear un tag con slug vacio|Datos aleatorios- Variables Kraken|
+|**3.** Crear un tag y valido|Datos aleatorios- Variables Kraken|
 |**Crear un tag con caracteres especiales** <br> **4.** Crear tag con nombre caracteres especiales <br> **5.** Crear Tag con slug caracteres especiales <br> **6.** Crear tag con descripcion caracteres especiales<br> |Pool de datos a priori. Gherkin|
 |**Crear un nuevo tag con tamaños de campos inválidos** <br> **6.** Crear tag con nombre vacio <br> **5.** Crear Tag con nombre de 192 caracteres o mas (frontera +1 o mas) <br> **7.** Crear tag con slug de 192 carateres o mas (frontera +1 o mas)<br>  **8.** Crear tag con descripcion de 501 carateres o mas (frontera +1 o mas)|Pool de datos a priori. Gherkin|
 
