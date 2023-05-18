@@ -1,7 +1,7 @@
 A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están implementadas en este repositorio en Cypress y en Kraken.
 
 |Escenario|Herramienta|Total|
-|:----|:----|
+|:----|:----|:----|
 |Editar Post|Cypress|14|
 |Editar Tag|Cypess|7|
 |Create Tag|Cypress|13|
