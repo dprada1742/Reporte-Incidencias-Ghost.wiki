@@ -59,7 +59,25 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 
 ## Funcionalidad: Editar Password
-### 13 Escenarios Cypress
+### 15 Escenarios Cypress
+
+|Escenario|Generación datos|
+|:----|:----|
+|1. Cambio de contraseña válida|Datos aleatorios- Faker|
+|2. Contraseña antigua y contraseña nueva son iguales|Datos aleatorios- Faker|
+|3. Contraseña antigua no válida|Datos aleatorios- Faker|
+|4. La nueva contraseña y la confirmación no coinciden:|Datos aleatorios- Faker|
+|5. Cambio de contraseña con longitud minima (10 caracteres)|Datos aleatorios- Faker|
+|6. Cambio de contraseña con longitud máxima|Datos aleatorios- Faker|
+|7. Cambio de contraseña con un solo caracter|Datos aleatorios- Faker|
+|8. Cambio de contraseña con campo Old password faltante|Apriori (Mockaroo) |
+|9. Cambio de contraseña con nueva contraseña en blanco|Pseudo aleatorio (Mockaroo API)|
+|10. Cambio de contraseña con contraseña de verificación en blanco|Datos aleatorios- Faker|
+|11. Cambio de contraseña con todos los campos en blanco|Datos aleatorios- Faker|
+|12. Cambio de contraseña con caracteres especiales|Datos aleatorios- Faker|
+|13. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo mayusculas) |Datos aleatorios- Faker|
+|14. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo numeros) |Datos aleatorios- Faker|
+|15. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo minusculas) |Datos aleatorios- Faker|
 
 
 
