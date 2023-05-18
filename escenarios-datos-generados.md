@@ -54,7 +54,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**1.** Crea dos tag con el mismo nombre|Datos aleatorios- Faker|
 |**2.** Crear un tag con slug vacio|Datos aleatorios- Faker|
 |**3.** Crear un tag y valido|Datos aleatorios- Faker|
-|**Crear un tag con caracteres especiales** <br> **4.** Crear tag nombre caracteres especiales <br> **5.** Crear Tag con Slug caracteres especiales <br> **6.** Crear tag con descripcion caracteres especiales<br> |Pool de datos a priori. Gherkin|
+|**Crear un tag con caracteres especiales** <br> **4.** Crear tag con nombre caracteres especiales <br> **5.** Crear Tag con slug caracteres especiales <br> **6.** Crear tag con descripcion caracteres especiales<br> |Pool de datos a priori. Gherkin|
 
 
 
