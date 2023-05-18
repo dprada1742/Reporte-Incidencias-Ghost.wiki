@@ -41,6 +41,15 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**14.** Editar el campo Color con un valor hexadecimal de 1 caracter|Datos aleatorios- Faker|
 |**15.** Editar el campo Color con un valor hexadecimal de 7 caracteres o mas (frontera +1)|Datos aleatorios- Faker|
 
+### 7 Escenarios Kraken
+|Escenario|Generación datos|
+|:--------------|:----|
+|**1.** Editar tag datos validos|Datos aleatorios- Variables Kraken|
+|**2.** Editar tag nombre repetido|Datos aleatorios- Variables Kraken|
+|**3.** Editar tag nombre repetido|Datos aleatorios- Variables Kraken|
+|**4.** Editar tag sin slug|Datos aleatorios- Variables Kraken|
+|**Editar tag caracteres especiales** <br> **5.** Editar tag noombre con caracteres especiales <br> **6.** Editar tag slug caracteres especiales. <br> **7.** Editar tag descripción caracteres especiales|Pool de datos a priori. Gherkin|
+
 ## Funcionalidad: Crear Tag
 ### 13 Escenarios Cypress 
 |Escenario|Generación datos|
@@ -54,7 +63,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**12.** Crea un nuevo tag con slug de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_slug_chars.json?key=b779c690)|
 |**13.** Crea un nuevo tag con descripción de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_description_tags.json?key=b779c690)|
 
-###  Escenarios Kraken
+### 8 Escenarios Kraken
 
 |Escenario|Generación datos|
 |:--------------|:----|
