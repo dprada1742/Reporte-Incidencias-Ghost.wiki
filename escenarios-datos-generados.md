@@ -3,7 +3,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |Escenario|Herramienta|Total|
 |:----|:----|:----|
 |Editar Post|Cypress|14|
-|Editar Tag|Cypess|9|
+|Editar Tag|Cypess|15|
 |Create Tag|Cypress|13|
 |Editar Password|Cypress|15|
 |Editar Password|Kraken|15|
@@ -25,15 +25,21 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 
 ## Funcionalidad: Editar Tag
-### 9 Escenarios Cypress
+### 15 Escenarios Cypress
 |Escenario|Generación datos|
 |:--------------|:----|
 |**Editar un nuevo tag con tamaños de campos inválidos** <br> **1.** Editar nombre con 192 caracteres o mas (frontera +1 o mas) <br> **2.** Editar Slug con 192 carateres o mas (frontera +1 o mas) <br> **3.** Editar Descripcion con 501 carateres o mas (frontera +1 o mas)<br>  **4.** Editar Nombre vacio|Pool de datos a priori. Disponibles en el archivo **Tag Tamaños Invalidos.json**.<br> La generacion de los datos se realizó con la ayuda de Mockaroo|
 |**5.** Editar tag con nombre de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_name_chars.json?key=b779c690)|
-|**6.** Editar tag con descripción de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_description_tags.json?key=b779c690)|
-|**7.** Editar tag datos validos|Datos aleatorios- Faker|
-|**8.** Editar tag nombre repetido|Datos aleatorios- Faker|
-|**9.** Crea un nuevo tag y lo edita con slug vacio|Datos aleatorios- Faker|
+|**6.** Editar tag con nombre de longitud igual a 1 caracter|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_name_chars.json?key=b779c690)|
+|**7.** Editar tag con descripción de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_description_tags.json?key=b779c690)|
+|**8.** Editar tag con descripción Vacia|Datos aleatorios- Faker|
+|**9.** Editar tag datos validos|Datos aleatorios- Faker|
+|**10.** Editar tag nombre repetido|Datos aleatorios- Faker|
+|**11.** Crea un nuevo tag y lo edita con slug vacio|Datos aleatorios- Faker|
+|**12.** Editar el campo Color con un valor hexadecimal valido|Datos aleatorios- Faker|
+|**13.** Editar el campo Color con un valor hexadecimal invalido|Datos aleatorios- Faker|
+|**14.** Editar el campo Color con un valor hexadecimal de 1 caracter|Datos aleatorios- Faker|
+|**15.** Editar el campo Color con un valor hexadecimal de 7 caracteres o mas (frontera +1)|Datos aleatorios- Faker|
 
 ## Funcionalidad: Crear Tag
 ### 13 Escenarios Cypress 
