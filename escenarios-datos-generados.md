@@ -57,6 +57,10 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**Crear un tag con caracteres especiales** <br> **4.** Crear tag con nombre caracteres especiales <br> **5.** Crear Tag con slug caracteres especiales <br> **6.** Crear tag con descripcion caracteres especiales<br> |Pool de datos a priori. Gherkin|
 
 
+## Funcionalidad: Editar Password
+### 13 Escenarios Cypress
+
+
 
 
 
