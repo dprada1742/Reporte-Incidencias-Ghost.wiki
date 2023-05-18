@@ -2,8 +2,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 |Escenario|Herramienta|Total|
 |:----|:----|:----|
-|Editar Post|Cypress|14|
-|Editar Post|Kraken||
+|Editar Post|Cypress-Kraken|28|
 |Editar Tag|Cypess|15|
 |Editar Tag|Kraken|7|
 |Create Tag|Cypress|13|
