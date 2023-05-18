@@ -12,7 +12,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 ||Total|120|
 
 ## Funcionalidad: Editar Post
-### 14 Escenarios Cypress
+### 14 Escenarios Cypress y los mismos implementados en Kraken
 |Escenario|Generación datos|
 |:----|:----|
 |1. Crear y editar el nombre de un post|Datos aleatorios- Faker|
