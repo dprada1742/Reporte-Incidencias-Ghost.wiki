@@ -3,8 +3,11 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |Escenario|Herramienta|Total|
 |:----|:----|:----|
 |Editar Post|Cypress|14|
+|Editar Post|Kraken||
 |Editar Tag|Cypess|15|
+|Editar Tag|Kraken|7|
 |Create Tag|Cypress|13|
+|Create Tag|Cypress|10|
 |Editar Password|Cypress|15|
 |Editar Password|Kraken|15|
 ||Total|120|
@@ -63,7 +66,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**12.** Crea un nuevo tag con slug de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_slug_chars.json?key=b779c690)|
 |**13.** Crea un nuevo tag con descripción de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_description_tags.json?key=b779c690)|
 
-### 8 Escenarios Kraken
+### 10 Escenarios Kraken
 
 |Escenario|Generación datos|
 |:--------------|:----|
@@ -71,7 +74,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**2.** Crear un tag con slug vacio|Datos aleatorios- Variables Kraken|
 |**3.** Crear un tag y valido|Datos aleatorios- Variables Kraken|
 |**Crear un tag con caracteres especiales** <br> **4.** Crear tag con nombre caracteres especiales <br> **5.** Crear Tag con slug caracteres especiales <br> **6.** Crear tag con descripcion caracteres especiales<br> |Pool de datos a priori. Gherkin|
-|**Crear un nuevo tag con tamaños de campos inválidos** <br> **6.** Crear tag con nombre vacio <br> **5.** Crear Tag con nombre de 192 caracteres o mas (frontera +1 o mas) <br> **7.** Crear tag con slug de 192 carateres o mas (frontera +1 o mas)<br>  **8.** Crear tag con descripcion de 501 carateres o mas (frontera +1 o mas)|Pool de datos a priori. Gherkin|
+|**Crear un nuevo tag con tamaños de campos inválidos** <br> **7.** Crear tag con nombre vacio <br> **8.** Crear Tag con nombre de 192 caracteres o mas (frontera +1 o mas) <br> **9.** Crear tag con slug de 192 carateres o mas (frontera +1 o mas)<br>  **10.** Crear tag con descripcion de 501 carateres o mas (frontera +1 o mas)|Pool de datos a priori. Gherkin|
 
 
 ## Funcionalidad: Editar Password
