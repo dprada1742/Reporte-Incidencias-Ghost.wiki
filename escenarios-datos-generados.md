@@ -18,8 +18,8 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |4. Crear y editar la URL de un post|Datos aleatorios- Faker|
 |**Crear y editar el post superando longitudes máximas. Cuatro Escenarios:** <br> 5. Nombre del post, más de 255 caracteres <br> 6. Meta título, más de 300 caracteres <br> 7. Meta descripción, más de 500 caracteres <br> 8. Twitter título, más de 300 caracteres|Apriori (Mockaroo) |
 |**Crear y editar un post con un nombre con caracteres especiales** <br> 9. Nombre del post con caracteres especiales <br> 10. Campo Excerpt con caracteres especiales<br>11. Campo Tag con caracteres especiales|Pseudo aleatorio (Mockaroo API)|
-|12. Crear y editar la URL de un post con una URL de 255 caracteres|Datos aleatorios- Faker|
-|13. Crear y editar la URL de un post con una URL de 256 caracteres|Datos aleatorios- Faker|
+|12. Crear y editar la URL de un post con una URL de 185 caracteres|Datos aleatorios- Faker|
+|13. Crear y editar la URL de un post con una URL de 186 caracteres|Datos aleatorios- Faker|
 |14. Editar autor inexistente|Datos aleatorios- Faker|
 
 
