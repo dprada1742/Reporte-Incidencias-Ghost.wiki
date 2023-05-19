@@ -2,8 +2,8 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 |Escenario|Herramienta|Total|
 |:----|:----|:----|
-|Crear Post|Cypress| |
-|Crear Post|Kraken| |
+|Crear Post|Cypress| 15 |
+|Crear Post|Kraken| 15 |
 |Editar Post|Cypress|14|
 |Editar Post|Kraken|13|
 |Editar Tag|Cypess|15|
@@ -13,6 +13,46 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |Editar Password|Cypress|15|
 |Editar Password|Kraken|15|
 ||Total|120|
+
+
+## Funcionalidad: Crear Post
+### 15 Escenarios Cypress
+|Escenario|Generación datos|
+|:----|:----|
+|1. Crear un nuevo Post con titulo valido y contenido valido   |     |
+|2. Crear un nuevo Post con titulo valido y contenido vacio   |     |
+|3. Crear un nuevo Post con titulo vacio y contenido vacio  |     |
+|4. Crear un nuevo Post con titulo vacio y contenido valido  |     |
+|5. Crear un nuevo Post con titulo un solo caracter y contenido valido  |     |
+|6. Crear un nuevo Post con titulo valido y contenido de un solo caracter  |     |
+|7. Crear un nuevo Post con titulo un solo caracter y contenido un solo caracter  |     |
+|8. Crear un nuevo Post con titulo de mil caracter y contenido valido  |     |
+|9. Crear un nuevo Post con titulo valido y contenido de mil caracter  |     |
+|10. Crear un nuevo Post con titulo contenido de mil caracter y contenido de mil caracter  |     |
+|11. Crear un nuevo Post con titulo con caracter especial y contenido valido  |     |
+|12. Crear un nuevo Post con titulo valido y contenido con caracteres especiales  |     |
+|13. Crear un nuevo Post con titulo con caracter especial y contenido con caracteres especiales  |     |
+|14. Crear un nuevo Post con titulo con inyección de SQL y contenido valido  |     |
+|15. Crear un nuevo Post con titulo valido  y contenido con inyección de SQL  |     |
+
+### 15 Escenarios kraken
+|Escenario|Generación datos|
+|:----|:----|
+|1. Crear un nuevo Post con titulo valido y contenido valido   |     |
+|2. Crear un nuevo Post con titulo valido y contenido vacio   |     |
+|3. Crear un nuevo Post con titulo vacio y contenido vacio  |     |
+|4. Crear un nuevo Post con titulo vacio y contenido valido  |     |
+|5. Crear un nuevo Post con titulo un solo caracter y contenido valido  |     |
+|6. Crear un nuevo Post con titulo valido y contenido de un solo caracter  |     |
+|7. Crear un nuevo Post con titulo un solo caracter y contenido un solo caracter  |     |
+|8. Crear un nuevo Post con titulo de mil caracter y contenido valido  |     |
+|9. Crear un nuevo Post con titulo valido y contenido de mil caracter  |     |
+|10. Crear un nuevo Post con titulo contenido de mil caracter y contenido de mil caracter  |     |
+|11. Crear un nuevo Post con titulo con caracter especial y contenido valido  |     |
+|12. Crear un nuevo Post con titulo valido y contenido con caracteres especiales  |     |
+|13. Crear un nuevo Post con titulo con caracter especial y contenido con caracteres especiales  |     |
+|14. Crear un nuevo Post con titulo con inyección de SQL y contenido valido  |     |
+|15. Crear un nuevo Post con titulo valido  y contenido con inyección de SQL  |     |
 
 ## Funcionalidad: Editar Post
 ### 14 Escenarios Cypress y los mismos implementados en Kraken
