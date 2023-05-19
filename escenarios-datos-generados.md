@@ -156,8 +156,8 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |10. Cambio de contraseña con contraseña de verificación en blanco|Datos aleatorios- Faker|
 |11. Cambio de contraseña con todos los campos en blanco|Datos aleatorios- Faker|
 |12. Cambio de contraseña con caracteres especiales|Datos aleatorios- Faker|
-|13. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo mayusculas) |Datos aleatorios- Faker|
-|14. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo numeros) |Datos aleatorios- Faker|
+|13. Cambio de contraseña con contraseña insegura |Datos aleatorios- Faker|
+|14. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo mayusculas) |Datos aleatorios- Faker|
 |15. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo minusculas) |Datos aleatorios- Faker|
 
 
