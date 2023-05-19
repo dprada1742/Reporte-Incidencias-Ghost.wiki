@@ -76,7 +76,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**Editar un nuevo tag con tamaños de campos inválidos** <br> **1.** Editar nombre con 192 caracteres o mas (frontera +1 o mas) <br> **2.** Editar Slug con 192 carateres o mas (frontera +1 o mas) <br> **3.** Editar Descripcion con 501 carateres o mas (frontera +1 o mas)<br>  **4.** Editar Nombre vacio|Pool de datos a priori. Disponibles en el archivo **Tag Tamaños Invalidos.json**.<br> La generacion de los datos se realizó con la ayuda de Mockaroo|
 |**5.** Editar tag con nombre de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_name_chars.json?key=b779c690)|
 |**6.** Editar tag con descripción de caracteres especiales|Pseudo aleatorio [Mockaroo API Call](https://my.api.mockaroo.com/tag_description_tags.json?key=b779c690)|
-|**7.** Editar tag con nombre de longitud igual a 1 caracter|Pseudo aleatorio [API CALL PENDIENTE]|
+|**7.** Editar tag con nombre de longitud igual a 1 caracter|Pseudo aleatorio|
 |**8.** Editar tag con descripción Vacia|Datos aleatorios- Faker|
 |**9.** Editar tag datos validos|Datos aleatorios- Faker|
 |**10.** Editar tag nombre repetido|Datos aleatorios- Faker|
