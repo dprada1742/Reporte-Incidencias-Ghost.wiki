@@ -26,9 +26,9 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |5. Crear un nuevo Post con titulo un solo caracter y contenido valido  |  Datos aleatorios- Faker   |
 |6. Crear un nuevo Post con titulo valido y contenido de un solo caracter  |   Datos aleatorios- Faker  |
 |7. Crear un nuevo Post con titulo un solo caracter y contenido un solo caracter  |   Datos aleatorios- Faker  |
-|8. Crear un nuevo Post con titulo de mil caracter y contenido valido  |  Apriori (Mockaroo)   |
+|8. Crear un nuevo Post con titulo de mil caracter y contenido valido  |  Datos aleatorios- Faker   |
 |9. Crear un nuevo Post con titulo valido y contenido de mil caracter  |   Datos aleatorios- Faker  |
-|10. Crear un nuevo Post con titulo contenido de mil caracter y contenido de mil caracter  |  Apriori (Mockaroo)   |
+|10. Crear un nuevo Post con titulo contenido de mil caracter y contenido de mil caracter  |  Datos aleatorios- Faker   |
 |11. Crear un nuevo Post con titulo con caracter especial y contenido valido  | Apriori (Mockaroo)   |
 |12. Crear un nuevo Post con titulo valido y contenido con caracteres especiales  |  Apriori (Mockaroo)   |
 |13. Crear un nuevo Post con titulo con caracter especial y contenido con caracteres especiales  |  Apriori (Mockaroo)   |
