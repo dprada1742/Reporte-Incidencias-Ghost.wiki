@@ -19,21 +19,21 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 ### 15 Escenarios Cypress
 |Escenario|Generación datos|
 |:----|:----|
-|1. Crear un nuevo Post con titulo valido y contenido valido   |     |
-|2. Crear un nuevo Post con titulo valido y contenido vacio   |     |
-|3. Crear un nuevo Post con titulo vacio y contenido vacio  |     |
-|4. Crear un nuevo Post con titulo vacio y contenido valido  |     |
-|5. Crear un nuevo Post con titulo un solo caracter y contenido valido  |     |
-|6. Crear un nuevo Post con titulo valido y contenido de un solo caracter  |     |
-|7. Crear un nuevo Post con titulo un solo caracter y contenido un solo caracter  |     |
-|8. Crear un nuevo Post con titulo de mil caracter y contenido valido  |     |
-|9. Crear un nuevo Post con titulo valido y contenido de mil caracter  |     |
-|10. Crear un nuevo Post con titulo contenido de mil caracter y contenido de mil caracter  |     |
-|11. Crear un nuevo Post con titulo con caracter especial y contenido valido  |     |
-|12. Crear un nuevo Post con titulo valido y contenido con caracteres especiales  |     |
-|13. Crear un nuevo Post con titulo con caracter especial y contenido con caracteres especiales  |     |
-|14. Crear un nuevo Post con titulo con inyección de SQL y contenido valido  |     |
-|15. Crear un nuevo Post con titulo valido  y contenido con inyección de SQL  |     |
+|1. Crear un nuevo Post con titulo valido y contenido valido   |  Datos aleatorios- Faker   |
+|2. Crear un nuevo Post con titulo valido y contenido vacio   |  Apriori (Mockaroo)  |
+|3. Crear un nuevo Post con titulo vacio y contenido vacio  |  Datos aleatorios- Faker   |
+|4. Crear un nuevo Post con titulo vacio y contenido valido  |  Datos aleatorios- Faker   |
+|5. Crear un nuevo Post con titulo un solo caracter y contenido valido  |  Datos aleatorios- Faker   |
+|6. Crear un nuevo Post con titulo valido y contenido de un solo caracter  |   Datos aleatorios- Faker  |
+|7. Crear un nuevo Post con titulo un solo caracter y contenido un solo caracter  |   Datos aleatorios- Faker  |
+|8. Crear un nuevo Post con titulo de mil caracter y contenido valido  |  Apriori (Mockaroo)   |
+|9. Crear un nuevo Post con titulo valido y contenido de mil caracter  |   Datos aleatorios- Faker  |
+|10. Crear un nuevo Post con titulo contenido de mil caracter y contenido de mil caracter  |  Apriori (Mockaroo)   |
+|11. Crear un nuevo Post con titulo con caracter especial y contenido valido  | Apriori (Mockaroo)   |
+|12. Crear un nuevo Post con titulo valido y contenido con caracteres especiales  |  Apriori (Mockaroo)   |
+|13. Crear un nuevo Post con titulo con caracter especial y contenido con caracteres especiales  |  Apriori (Mockaroo)   |
+|14. Crear un nuevo Post con titulo con inyección de SQL y contenido valido  |  Apriori (Mockaroo)   |
+|15. Crear un nuevo Post con titulo valido  y contenido con inyección de SQL  |  Apriori (Mockaroo)  |
 
 ### 15 Escenarios kraken
 |Escenario|Generación datos|
