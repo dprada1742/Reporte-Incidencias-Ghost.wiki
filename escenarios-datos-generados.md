@@ -144,21 +144,21 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 |Escenario|Generación datos|
 |:----|:----|
-|1. Cambio de contraseña válida|Datos aleatorios- Faker|
-|2. Contraseña antigua y contraseña nueva son iguales|Datos aleatorios- Faker|
-|3. Contraseña antigua no válida|Datos aleatorios- Faker|
-|4. La nueva contraseña y la confirmación no coinciden:|Datos aleatorios- Faker|
-|5. Cambio de contraseña con longitud minima (10 caracteres)|Datos aleatorios- Faker|
-|6. Cambio de contraseña con longitud muy grande (1000 caracteres)|Datos aleatorios- Faker|
-|7. Cambio de contraseña con un solo caracter|Datos aleatorios- Faker|
-|8. Cambio de contraseña con campo Old password faltante|Apriori (Mockaroo) |
-|9. Cambio de contraseña con nueva contraseña en blanco|Pseudo aleatorio (Mockaroo API)|
-|10. Cambio de contraseña con contraseña de verificación en blanco|Datos aleatorios- Faker|
-|11. Cambio de contraseña con todos los campos en blanco|Datos aleatorios- Faker|
-|12. Cambio de contraseña con caracteres especiales|Datos aleatorios- Faker|
-|13. Cambio de contraseña con contraseña insegura |Apriori (Mockaroo)|
-|14. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo mayusculas) |Apriori (Mockaroo)|
-|15. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo minusculas) |Apriori (Mockaroo)|
+|1. Cambio de contraseña válida|Datos aleatorios- Variables Kraken|
+|2. Contraseña antigua y contraseña nueva son iguales|Datos aleatorios- Variables Kraken|
+|3. Contraseña antigua no válida|Datos aleatorios- Variables Kraken|
+|4. Cambio de contraseña que es el mismo email del usuario|Datos aleatorios- Variables Kraken|
+|5. Cambio de contraseña con longitud minima (10 caracteres)|Datos aleatorios- Variables Kraken|
+|6. Cambio de contraseña con longitud muy grande (50 caracteres)|Datos aleatorios- Variables Kraken|
+|7. Cambio de contraseña con un solo caracter|Datos aleatorios- Variables Kraken|
+|8. Cambio de contraseña con campo Old password faltante|Datos aleatorios- Variables Kraken|
+|9. Cambio de contraseña con nueva contraseña en blanco|Datos aleatorios- Variables Kraken|
+|10. Cambio de contraseña con contraseña de verificación en blanco|Datos aleatorios- Variables Kraken|
+|11. Cambio de contraseña con todos los campos en blanco|Datos aleatorios- Variables Kraken|
+|12. Cambio de contraseña con caracteres especiales|Datos aleatorios- Variables Kraken|
+|13. Cambio de contraseña con contraseña insegura |Datos aleatorios- Variables Kraken|
+|14. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo mayusculas) |Datos aleatorios- Variables Kraken|
+|15. Cambio de contraseñas que cumplan parcialmente los requisitos de complejidad (Solo minusculas) |Datos aleatorios- Variables Kraken|
 
 
 
