@@ -6,7 +6,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |Crear Post|Kraken| 15 |
 |Editar Post|Cypress|14|
 |Editar Post|Kraken|13|
-|Editar Tag|Cypess|15|
+|Editar Tag|Cypess|11|
 |Editar Tag|Kraken|7|
 |Create Tag|Cypress|13|
 |Create Tag|Kraken|10|
@@ -70,7 +70,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 
 
 ## Funcionalidad: Editar Tag
-### 15 Escenarios Cypress
+### 11 Escenarios Cypress
 |Escenario|Generación datos|
 |:--------------|:----|
 |**Editar un nuevo tag con tamaños de campos inválidos** <br> **1.** Editar nombre con 192 caracteres o mas (frontera +1 o mas) <br> **2.** Editar Slug con 192 carateres o mas (frontera +1 o mas) <br> **3.** Editar Descripcion con 501 carateres o mas (frontera +1 o mas)<br>  **4.** Editar Nombre vacio|Pool de datos a priori. Disponibles en el archivo **Tag Tamaños Invalidos.json**.<br> La generacion de los datos se realizó con la ayuda de Mockaroo|
@@ -81,10 +81,6 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |**9.** Editar tag datos validos|Datos aleatorios- Faker|
 |**10.** Editar tag nombre repetido|Datos aleatorios- Faker|
 |**11.** Crea un nuevo tag y lo edita con slug vacio|Datos aleatorios- Faker|
-|**12.** Editar el campo Color con un valor hexadecimal valido|Datos aleatorios- Faker|
-|**13.** Editar el campo Color con un valor hexadecimal invalido|Datos aleatorios- Faker|
-|**14.** Editar el campo Color con un valor hexadecimal de 1 caracter|Datos aleatorios- Faker|
-|**15.** Editar el campo Color con un valor hexadecimal de 7 caracteres o mas (frontera +1)|Datos aleatorios- Faker|
 
 ### 7 Escenarios Kraken
 |Escenario|Generación datos|
