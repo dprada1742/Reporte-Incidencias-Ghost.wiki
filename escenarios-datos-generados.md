@@ -12,7 +12,7 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |Create Tag|Kraken|10|
 |Editar Password|Cypress|15|
 |Editar Password|Kraken|15|
-||Total|132|
+||Total|128|
 
 
 ## Funcionalidad: Crear Post
