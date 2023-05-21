@@ -39,20 +39,20 @@ A continuación, se presentan 120 escenarios sobre la aplicación Ghost. Están 
 |Escenario|Generación datos|
 |:----|:----|
 |1. Crear un nuevo Post con titulo valido y contenido valido   |  Datos aleatorios- Variables Kraken   |
-|2. Crear un nuevo Post con titulo valido y contenido vacio   |  Datos aleatorios- Variables Kraken   |
-|3. Crear un nuevo Post con titulo vacio y contenido vacio  |  Datos aleatorios- Variables Kraken   |
-|4. Crear un nuevo Post con titulo vacio y contenido valido  |  Datos aleatorios- Variables Kraken   |
-|5. Crear un nuevo Post con titulo un solo caracter y contenido valido  |  Datos aleatorios- Variables Kraken   |
+|2. Crear un nuevo Post con titulo valido extenso y contenido valido   |  Datos aleatorios- Variables Kraken   |
+|3. Crear un nuevo Post con titulo caracter especial y contenido valido  |  Datos aleatorios- Variables Kraken   |
+|4. Crear un nuevo Post con titulo valido y contenido vacio  |  Datos aleatorios- Variables Kraken   |
+|5. Crear un nuevo Post con titulo vacio caracter y contenido valido  |  Datos aleatorios- Variables Kraken   |
 |6. Crear un nuevo Post con titulo valido y contenido de un solo caracter  |  Datos aleatorios- Variables Kraken   |
-|7. Crear un nuevo Post con titulo un solo caracter y contenido un solo caracter  |  Datos aleatorios- Variables Kraken   |
-|8. Crear un nuevo Post con titulo de mil caracter y contenido valido  |  Datos aleatorios- Variables Kraken   |
-|9. Crear un nuevo Post con titulo valido y contenido de mil caracter  |  Datos aleatorios- Variables Kraken   |
-|10. Crear un nuevo Post con titulo contenido de mil caracter y contenido de mil caracter  |  Datos aleatorios- Variables Kraken   |
-|11. Crear un nuevo Post con titulo con caracter especial y contenido valido  |  Datos aleatorios- Variables Kraken   |
-|12. Crear un nuevo Post con titulo valido y contenido con caracteres especiales  |  Datos aleatorios- Variables Kraken   |
+|7. Crear un nuevo Post con titulo un solo caracter, contenido con caracteres especiales y un tag tipo string  |  Datos aleatorios- Variables Kraken   |
+|8. Crear un nuevo Post con titulo valido, contenido valido y un tag alfanumerico  |  Datos aleatorios- Variables Kraken   |
+|9. Crear un nuevo Post con titulo valido, contenido valido y un tag tipo string  |  Datos aleatorios- Variables Kraken   |
+|10. Crear un nuevo Post con titulo un solo caracter, contenido con caracteres especiales y un tag tipo númerico  |  Datos aleatorios- Variables Kraken   |
+|11. Crear un nuevo Post con titulo inyección de sentencia sql y contenido valido  |  Datos aleatorios- Variables Kraken   |
+|12. Crear un nuevo Post con titulo valido y contenido con inyección sql  |  Datos aleatorios- Variables Kraken   |
 |13. Crear un nuevo Post con titulo con caracter especial y contenido con caracteres especiales  |  Datos aleatorios- Variables Kraken   |
-|14. Crear un nuevo Post con titulo con inyección de SQL y contenido valido  |  Datos aleatorios- Variables Kraken   |
-|15. Crear un nuevo Post con titulo valido  y contenido con inyección de SQL  |  Datos aleatorios- Variables Kraken   |
+|14. Crear un nuevo Post con titulo con inyección de SQL y contenido vacio  |  Datos aleatorios- Variables Kraken   |
+|15. Crear un nuevo Post con titulo valido  y contenido con letras lenguaje extranjero  |  Datos aleatorios- Variables Kraken   |
 
 ## Funcionalidad: Editar Post
 ### 14 Escenarios Cypress y los mismos implementados en Kraken
